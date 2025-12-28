@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="/submit-data">
+      <label>
+        Họ và tên:
+        <input type="text" name="fullname" />
+      </label>
+      <br /><br />
+
+      <label>
+        Ngày sinh:
+        <input type="date" name="birthday" />
+      </label>
+      <br /><br />
+
+      <label>
+        Giới tính:
+        <input type="radio" name="gender" value="Nam" /> Nam
+        <input type="radio" name="gender" value="Nu" /> Nữ
+      </label>
+      <br /><br />
+
+      <label>
+        Số điện thoại:
+        <input type="text" name="phone" />
+      </label>
+      <br /><br />
+
+      <label>
+        Email:
+        <input type="email" name="email" />
+      </label>
+      <br /><br />
+
+      <label>
+        Tên công ty:
+        <input type="text" name="companyname" />
+      </label>
+      <br /><br />
+
+      <label>
+        Vai trò trong công ty
+        <select name="role">
+          <option>Giám đốc điều hành (CEO)</option>
+          <option>Trưởng nhóm</option>
+          <option>Nhân viên</option>
+        </select>
+      </label>
+      <br /><br />
+
+      <label>
+        Quy mô công ty
+        <select name="capacity">
+          <option>Doanh nghiệp nhỏ</option>
+          <option>Doanh nghiệp vừa</option>
+          <option>Doanh nghiệp lớn</option>
+        </select>
+      </label>
+      <br /><br />
+
+      <label>
+        Nghành nghề công ty:
+        <input type="text" name="companymajor" />
+      </label>
+      <br /><br />
+
+      <label>
+        Lý do tham gia CLB:
+        <textarea name="" id=""></textarea>
+      </label>
+      <br /><br />
+
+      <label>
+        Kinh nghiệm lãnh đạo:
+        <textarea name="" id=""></textarea>
+      </label>
+      <br /><br />
+
+      <label>
+        Mục tiêu khi tham gia câu lạc bộ:
+        <textarea name="" id=""></textarea>
+      </label>
+      <br /><br />
+
+      <label for="event">
+        Thời gian rảnh:
+        <input type="checkbox" id="" name="network" />Networking
+        <input type="checkbox" name="workshop" id="" />Workshops
+        <input type="checkbox" name="conference" id="" />Hội thảo<br />
+      </label>
+
+       <label for="register">
+        Đăng ký nhận bản tin:
+        <input type="checkbox" name="yes" id="" />Có<br />
+      </label>
+      <br />
+      
+      <input type="submit" value="Đăng ký thành viên" />
+    </form>
+  </body>
+</html>
